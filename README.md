@@ -39,7 +39,7 @@ The intermediate values are mostly absent, which confirms the gates are behaving
 
 ```bash
 pip install torch torchvision matplotlib numpy
-python self_pruning_network.py
+python self_pruning_nn.py
 ```
 
 Downloads CIFAR-10 automatically on first run. Output plot is saved to `outputs/gate_distribution.png`. Set `EPOCHS = 40` for stronger accuracy numbers.
